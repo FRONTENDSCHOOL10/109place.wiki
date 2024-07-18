@@ -6,7 +6,11 @@
 
 <h2  align=center>🐶 Vanilla Project 9조 🐶</h2>
 <h4  align=center>🚨 구사일생 - 구해조 🚨</h4>
+<div align="center">
 
+프론트엔드 스쿨 10기 바닐라 프로젝트 진행 과정을 기록하는 공간 입니다
+
+</div>
 
 <!-- markdown -->
 <div align="center">
@@ -65,58 +69,7 @@
   <img src="https://img.shields.io/badge/github-181717?style=flat&logo=github&logoColor=white" />&nbsp;
 </div>
  <!-- <a href="/" > <h3>:dog: 페이지 </h3> </a> -->
-
-
-Welcome to the 109place wiki! 🐶
-
-프론트엔드 스쿨 10기 바닐라 프로젝트 진행 과정을 기록하는 공간 입니다
-
-
-
-<div align="center">
-  <table>
-    <thead>
-      <tr>
-        <th>이름</th>
-        <th>MBTI</th>
-        <th>역할</th>
-        <th>깃허브 페이지</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>안재명</td>
-        <td>INTJ</td>
-        <td>스크럼 마스터 🛠️</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
-      </tr>
-      <tr>
-        <td>박새롬</td>
-        <td>INFP</td>
-        <td>발표자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
-      </tr>
-      <tr>
-        <td>엄신혜</td>
-        <td>ENFP</td>
-        <td>PPT 작성자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
-      </tr>
-      <tr>
-        <td>이민제</td>
-        <td>ISFP</td>
-        <td>데일리 스크럼 기록자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
-      </tr>
-      <tr>
-        <td>이예린</td>
-        <td>INFJ</td>
-        <td>노션, 깃허브 페이지 관리자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+</br>
 
 <div align="center">
   <table>
