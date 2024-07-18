@@ -69,8 +69,8 @@
   <img src="https://img.shields.io/badge/github-181717?style=flat&logo=github&logoColor=white" />&nbsp;
 </div>
  <!-- <a href="/" > <h3>:dog: 페이지 </h3> </a> -->
-
-
+<br>
+</hr>
 <h2  align=center>🐶 스크럼 기록 🐶</h2>
 <div align="center">
   <table>
