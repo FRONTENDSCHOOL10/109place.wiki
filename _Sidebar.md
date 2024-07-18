@@ -20,7 +20,7 @@
 Daily Scrum
 </summary>
 <ul>
-<li><a href="">스크럼1</a></li>
+<li><a href="">0705 데일리 스크럼</a></li>
 <li><a href="">스크럼2</a></li>
 </ul>
 </details>
