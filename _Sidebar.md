@@ -20,17 +20,14 @@
 Daily Scrum
 </summary>
 <ul>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
-<li><a href="">0705 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-5%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0705 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-6%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0706 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-7%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0707 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-9%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0709 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-10%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0710 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-11%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0711 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-15%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0715 데일리 스크럼</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/7%EC%9B%94-16%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC">0716 데일리 스크럼</a></li>
 </ul>
 </details>
 
