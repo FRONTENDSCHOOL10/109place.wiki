@@ -118,11 +118,10 @@ Welcome to the 109place wiki! 🐶
   </table>
 </div>
 
-
-# 7월 2024 스크럼 회고
-
-<table>
-    <tr>
+<div align="center">
+  <table>
+    <thead>
+      <tr>
         <th>일</th>
         <th>월</th>
         <th>화</th>
@@ -130,32 +129,54 @@ Welcome to the 109place wiki! 🐶
         <th>목</th>
         <th>금</th>
         <th>토</th>
-    </tr>
-    <tr>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
         <td></td>
         <td></td>
         <td></td>
         <td></td>
         <td></td>
-        <td align="center"><a href="7월-5일-스크럼"><b>5</b></a></td>
-        <td align="center"><a href="7월-6일-스크럼"><b>6</b></a></td>
-    </tr>
-    <tr>
-        <td align="center"><a href="7월-7일-스크럼"><b>7</b></a></td>
-        <td align="center"><a href="7월-8일-스크럼"><b>8</b></a></td>
-        <td align="center"><a href="7월-9일-스크럼"><b>9</b></a></td>
-        <td align="center"><a href="7월-10일-스크럼"><b>10</b></a></td>
-        <td align="center"><a href="7월-11일-스크럼"><b>11</b></a></td>
-        <td align="center"><a href="7월-12일-스크럼"><b>12</b></a></td>
-        <td align="center"><a href="7월-13일-스크럼"><b>13</b></a></td>
-    </tr>
-    <tr>
-        <td align="center"><a href="7월-14일-스크럼"><b>14</b></a></td>
-        <td align="center"><a href="7월-15일-스크럼"><b>15</b></a></td>
-        <td align="center"><a href="7월-16일-스크럼"><b>16</b></a></td>
-        <td align="center"><a href="7월-17일-스크럼"><b>17</b></a></td>
+        <td><a href="7월-5일-스크럼">5</a></td>
+        <td><a href="7월-6일-스크럼">6</a></td>
+      </tr>
+      <tr>
+        <td><a href="7월-7일-스크럼">7</a></td>
+        <td>8</td>
+        <td>9</td>
+        <td>10</td>
+        <td><a href="7월-11일-스크럼">11</a></td>
+        <td>12</td>
+        <td>13</td>
+      </tr>
+      <tr>
+        <td>14</td>
+        <td><a href="7월-15일-스크럼">15</a></td>
+        <td><a href="7월-16일-스크럼">16</a></td>
+        <td>17</td>
+        <td><a href="7월-18일-스크럼">18</a></td>
+        <td>19</td>
+        <td>20</td>
+      </tr>
+      <tr>
+        <td>21</td>
+        <td>22</td>
+        <td>23</td>
+        <td>24</td>
+        <td>25</td>
+        <td>26</td>
+        <td>27</td>
+      </tr>
+      <tr>
+        <td>28</td>
+        <td>29</td>
+        <td>30</td>
+        <td>31</td>
         <td></td>
         <td></td>
         <td></td>
-    </tr>
-</table>
+      </tr>
+    </tbody>
+  </table>
+</div>
