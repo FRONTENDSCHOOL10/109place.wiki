@@ -1,18 +1,54 @@
 <h1><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/">Home</a></h1>
 
-<h1>🗂️📁📃📄📑🗒️📝Pages</h1>
+<h1>📑Pages</h1>
 <ul>
-<li><a href="https://www.notion.so/9-1e8466526631461ea44b1eb52be8bdcb">notion</a></li>
-<li><a href="https://docs.google.com/presentation/d/1T6FvkHlrBrdqOr3IeatzGmP3xuww76NRBpti4ojlTm0/edit">ppt</a></li>
-<li><a href="">tmzlf tmvpr</a>Deployment address</li>
+<li><a href="https://www.notion.so/9-1e8466526631461ea44b1eb52be8bdcb">🚨 notion</a></li>
+<li><a href="https://docs.google.com/presentation/d/1T6FvkHlrBrdqOr3IeatzGmP3xuww76NRBpti4ojlTm0/edit">💬 ppt</a></li>
+<li><a href="https://109place.netlify.app/">💻 Deployment address</a></li>
 </ul>
 
-<h1> ㅔ무ㅜㅑㅜㅎ </h1>
+<h1>👩‍💻 Process</h1>
 <details>
 <summary>
-스크럼
+Scrum
 </summary>
 <ul>
 <li><a href="">스크럼1</a></li>
+<li><a href="">스크럼2</a></li>
 </ul>
 </details>
+
+<details>
+<summary>
+trouble shooting
+</summary>
+<ul>
+<li><a href="">이슈1</a></li>
+<li><a href="">이슈2</a></li>
+</ul>
+</details>
+
+<details>
+<summary>
+Task assignment
+</summary>
+<ul>
+<li><a href="">컴포넌트</a></li>
+<li><a href="">페이지</a></li>
+</ul>
+</details>
+
+
+<h1>📑convention</h1>
+<ul>
+<li><a href="https://www.notion.so/9-1e8466526631461ea44b1eb52be8bdcb">Git Commit</a></li>
+<li><a href="https://docs.google.com/presentation/d/1T6FvkHlrBrdqOr3IeatzGmP3xuww76NRBpti4ojlTm0/edit">Commit Convention</a></li>
+<li><a href="https://109place.netlify.app/">Coding Convention</a></li>
+</ul>
+
+<h1>📑Requirements</h1>
+<ul>
+<li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">Initial backlog</a></li>
+<li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">bocklog</a></li>
+<li><a href="https://109place.netlify.app/">figma</a></li>
+</ul>
