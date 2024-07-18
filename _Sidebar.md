@@ -7,7 +7,7 @@
 <li><a href="https://109place.netlify.app/">💻 deployment address</a></li>
 </ul>
 
-<h1>📝 Requirements Specification</h1>
+<h1>📝 Requirements</h1>
 <ul>
 <li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">🎨 figma</a></li>
 <li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">✏️ Initial backlog</a></li>
