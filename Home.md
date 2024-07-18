@@ -1,9 +1,7 @@
+<img src="https://github.com/user-attachments/assets/d227f2e9-7608-419f-918a-d5d0059bd147" alt="제목_없는_아트워크 2" style="width: 80%;">
 
 
-<div align=center>
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=246BEB&text=109&nbsp;플레이스&animation=fadeIn" alt="header">
-</div>
-
+</br>
 <h2  align=center>🐶 Vanilla Project 9조 🐶</h2>
 <h4  align=center>🚨 구사일생 - 구해조 🚨</h4>
 <div align="center">
