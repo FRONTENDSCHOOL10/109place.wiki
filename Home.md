@@ -72,11 +72,90 @@ Welcome to the 109place wiki! 🐶
 프론트엔드 스쿨 10기 바닐라 프로젝트 진행 과정을 기록하는 공간 입니다
 
 
-## 7월 2024 스크럼 회고
+
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th>이름</th>
+        <th>MBTI</th>
+        <th>역할</th>
+        <th>깃허브 페이지</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>안재명</td>
+        <td>INTJ</td>
+        <td>스크럼 마스터 🛠️</td>
+        <td><a href="https://github.com/username">GitHub</a></td>
+      </tr>
+      <tr>
+        <td>박새롬</td>
+        <td>INFP</td>
+        <td>발표자</td>
+        <td><a href="https://github.com/username">GitHub</a></td>
+      </tr>
+      <tr>
+        <td>엄신혜</td>
+        <td>ENFP</td>
+        <td>PPT 작성자</td>
+        <td><a href="https://github.com/username">GitHub</a></td>
+      </tr>
+      <tr>
+        <td>이민제</td>
+        <td>ISFP</td>
+        <td>데일리 스크럼 기록자</td>
+        <td><a href="https://github.com/username">GitHub</a></td>
+      </tr>
+      <tr>
+        <td>이예린</td>
+        <td>INFJ</td>
+        <td>노션, 깃허브 페이지 관리자</td>
+        <td><a href="https://github.com/username">GitHub</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-|---|---|---|---|---|---|---|
-|   |   |   |   |   | [**5**](7월-5일-스크럼) | [**6**](7월-6일-스크럼) |
-| [**7**](7월-7일-스크럼) | [**8**](7월-8일-스크럼) | [**9**](7월-9일-스크럼) | [**10**](7월-10일-스크럼) | [**11**](7월-11일-스크럼) | [**12**](7월-12일-스크럼) | [**13**](7월-13일-스크럼) |
-| [**14**](7월-14일-스크럼) | [**15**](7월-15일-스크럼) | [**16**](7월-16일-스크럼) | [**17**](7월-17일-스크럼) |   |   |   |
+# 7월 2024 스크럼 회고
+
+<table>
+    <tr>
+        <th>일</th>
+        <th>월</th>
+        <th>화</th>
+        <th>수</th>
+        <th>목</th>
+        <th>금</th>
+        <th>토</th>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td align="center"><a href="7월-5일-스크럼"><b>5</b></a></td>
+        <td align="center"><a href="7월-6일-스크럼"><b>6</b></a></td>
+    </tr>
+    <tr>
+        <td align="center"><a href="7월-7일-스크럼"><b>7</b></a></td>
+        <td align="center"><a href="7월-8일-스크럼"><b>8</b></a></td>
+        <td align="center"><a href="7월-9일-스크럼"><b>9</b></a></td>
+        <td align="center"><a href="7월-10일-스크럼"><b>10</b></a></td>
+        <td align="center"><a href="7월-11일-스크럼"><b>11</b></a></td>
+        <td align="center"><a href="7월-12일-스크럼"><b>12</b></a></td>
+        <td align="center"><a href="7월-13일-스크럼"><b>13</b></a></td>
+    </tr>
+    <tr>
+        <td align="center"><a href="7월-14일-스크럼"><b>14</b></a></td>
+        <td align="center"><a href="7월-15일-스크럼"><b>15</b></a></td>
+        <td align="center"><a href="7월-16일-스크럼"><b>16</b></a></td>
+        <td align="center"><a href="7월-17일-스크럼"><b>17</b></a></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
