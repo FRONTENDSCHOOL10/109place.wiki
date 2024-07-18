@@ -14,11 +14,10 @@
 <li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">✏️ backlog</a></li>
 </ul>
 
-
-<h1>👩‍💻 Process</h1>
+<h1>👩‍💻 Scrum</h1>
 <details>
 <summary>
-Scrum
+Daily Scrum
 </summary>
 <ul>
 <li><a href="">스크럼1</a></li>
@@ -26,15 +25,13 @@ Scrum
 </ul>
 </details>
 
-<details>
-<summary>
-trouble shooting
-</summary>
+
+<h1>👩‍💻Software development</h1>
 <ul>
-<li><a href="">이슈1</a></li>
-<li><a href="">이슈2</a></li>
-</ul>
-</details>
+<li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">개발환경</a></li>
+<li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">db 설계</a></li>
+<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">폴더 구조</a></li>
+<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">pageflow</a></li>
 
 <details>
 <summary>
@@ -45,15 +42,6 @@ Task assignment
 <li><a href="">페이지</a></li>
 </ul>
 </details>
-
-
-
-<h1>📑Software development</h1>
-<ul>
-<li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">개발환경</a></li>
-<li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">db 설계</a></li>
-<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">폴더 구조</a></li>
-<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">pageflow</a></li>
 </ul>
 
 
