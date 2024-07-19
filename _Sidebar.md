@@ -32,9 +32,8 @@ Daily Scrum
 </details>
 
 
-<h1>💻 development</h1>
+<h1>💻 Development</h1>
 <ul>
-<li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">개발 환경</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/DB-%EC%84%A4%EA%B3%84-%EA%B5%AC%EC%A1%B0">DB 설계</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/Page-Flow">Page Flow</a></li>
 </ul>
