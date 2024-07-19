@@ -32,10 +32,10 @@ Daily Scrum
 </details>
 
 
-<h1>💻 Development</h1>
+<h1>🗂️ Development</h1>
 <ul>
-<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/DB-%EC%84%A4%EA%B3%84-%EA%B5%AC%EC%A1%B0">DB 설계</a></li>
-<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/Page-Flow">Page Flow</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/DB-%EC%84%A4%EA%B3%84-%EA%B5%AC%EC%A1%B0">📂 DB 설계</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/Page-Flow">📂 Page Flow</a></li>
 </ul>
 
 
