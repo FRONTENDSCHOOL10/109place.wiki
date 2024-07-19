@@ -26,7 +26,7 @@
         <td>안재명</td>
         <td>INTJ</td>
         <td>스크럼 마스터 🛠️</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
+        <td><a href="https://github.com/A-Jamong">GitHub</a></td>
       </tr>
       <tr>
         <td>박새롬</td>
@@ -44,13 +44,13 @@
         <td>이민제</td>
         <td>ISFP</td>
         <td>데일리 스크럼 기록자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
+        <td><a href="https://github.com/minnje">GitHub</a></td>
       </tr>
       <tr>
         <td>이예린</td>
         <td>INFJ</td>
         <td>노션, 깃허브 페이지 관리자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
+        <td><a href="https://github.com/2yerin">GitHub</a></td>
       </tr>
     </tbody>
   </table>
