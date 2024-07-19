@@ -32,7 +32,7 @@
         <td>박새롬</td>
         <td>INFP</td>
         <td>발표자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
+        <td><a href="https://github.com/gomsaee">GitHub</a></td>
       </tr>
       <tr>
         <td>엄신혜</td>
