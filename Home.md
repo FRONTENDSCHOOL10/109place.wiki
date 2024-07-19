@@ -38,7 +38,7 @@
         <td>엄신혜</td>
         <td>ENFP</td>
         <td>PPT 작성자</td>
-        <td><a href="https://github.com/username">GitHub</a></td>
+        <td><a href="https://github.com/sarada-sinhye">GitHub</a></td>
       </tr>
       <tr>
         <td>이민제</td>
