@@ -32,7 +32,7 @@ Daily Scrum
 </details>
 
 
-<h1>👩‍💻Software development</h1>
+<h1>💻 development</h1>
 <ul>
 <li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">개발환경</a></li>
 <li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">db 설계</a></li>
