@@ -2,16 +2,16 @@
 
 <h1>📌 Pages</h1>
 <ul>
-<li><a href="https://www.notion.so/9-1e8466526631461ea44b1eb52be8bdcb">🚨 notion</a></li>
-<li><a href="https://docs.google.com/presentation/d/1T6FvkHlrBrdqOr3IeatzGmP3xuww76NRBpti4ojlTm0/edit">💬 ppt</a></li>
-<li><a href="https://109place.netlify.app/">💻 deployment address</a></li>
+<li><a href="https://www.notion.so/9-1e8466526631461ea44b1eb52be8bdcb">🚨 Notion</a></li>
+<li><a href="https://docs.google.com/presentation/d/1T6FvkHlrBrdqOr3IeatzGmP3xuww76NRBpti4ojlTm0/edit">💬 PPT</a></li>
+<li><a href="https://109place.netlify.app/">💻 Deployment Address</a></li>
 </ul>
 
 <h1>📝 Requirements</h1>
 <ul>
-<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">🎨 figma</a></li>
-<li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">✏️ Initial backlog</a></li>
-<li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">✏️ backlog</a></li>
+<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">🎨 Figma</a></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">✏️ Initial Backlog</a></li>
+<li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">✏️ Backlog</a></li>
 </ul>
 
 <h1>👩‍💻 Scrum</h1>
@@ -36,7 +36,7 @@ Daily Scrum
 <ul>
 <li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">개발 환경</a></li>
 <li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">DB 설계</a></li>
-<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">pageflow</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/109place/wiki/Page-Flow">Page Flow</a></li>
 </ul>
 
 
