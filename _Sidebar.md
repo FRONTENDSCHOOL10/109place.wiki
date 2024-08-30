@@ -9,7 +9,7 @@
 
 <h1>📝 Requirements</h1>
 <ul>
-<li><a href="https://www.figma.com/design/1Ik58jKutuUnbxVNeQNLXC/9%EC%A1%B0-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4?node-id=0-1">🎨 Figma</a></li>
+<li><a href="https://www.figma.com/board/VyNsJV8YF9HqgE92bLz5fM/8lo8loME-app?node-id=0-1&t=meVNAFmKoLu4Bc0N-1">🎨 Figma</a></li>
 <li><a href="https://docs.google.com/spreadsheets/d/1mz51Fy-qVaYhSZwH2RCxIRf6JUAoqDGBoJLK_kZNGUA/edit?gid=0#gid=0">✏️ Initial Backlog</a></li>
 <li><a href="https://www.notion.so/50870c809af34e2a839003974baeec2d">✏️ Backlog</a></li>
 </ul>
